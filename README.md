@@ -1,1 +1,0 @@
-# eatmates-privacy-policy
